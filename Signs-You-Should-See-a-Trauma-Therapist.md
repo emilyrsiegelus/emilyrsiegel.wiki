@@ -20,12 +20,12 @@ If the emotional volatility disrupts your interactions, it is very important to 
 
 People with unresolved trauma experience hypervigilance – that means they always scan the environment for threats. This state of stress is linked to post-traumatic stress disorder, where the brain remains in survival mode. If you are struggling with excessive anxiety and intrusive thoughts,_**[Therapy Modalities for Trauma](https://emilyrsiegel.com/)**_ can be very helpful for you to restore your sense of safety and balance.
 
-**Avoiding Certain Situations **
+**Avoiding Certain Situations**
 
 Avoidance is a clear symptom of trauma. Sometimes, many individuals can go out of their way to avoid places conversation that remind them of the past pain. The coping mechanism offers temporary relief to reinforce fear-based responses and lead to social isolation. 
 Over time, this avoidance can impact both personal and professional life. Working with a trauma therapist can help individuals to process the experience in a supportive and controlled environment.
 
-**Physical Symptoms **
+**Physical Symptoms**
 
 Experiencing trauma over time not only affects the mind, but it also impacts your physical health. Many trauma survivors report chronic pain, digestive issues, migraines, and fatigue without any identifiable medical issue. This is because trauma dysregulates the nervous system and contributes to various conditions, including irritable bowel syndrome and fibromyalgia. 
 
