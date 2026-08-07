@@ -4,7 +4,7 @@
 
 Living with unresolved trauma, emotional abuse, toxic relationships, and even repeated exposure can be mentally and physically exhausting. 
 
-By understanding how trauma manifests are can be your first step to healing. If you are struggling with persistent emotional distress and want to explore trauma treatment options, this article is for you. before your start _**[Trauma Therapy in Georgia]**_(https://emilyrsiegel.com/trauma-therapy/), know your signs. _**Call Now-6788227030**_ to speak with a trauma therapist if these challenges are affecting your daily life.
+By understanding how trauma manifests are can be your first step to healing. If you are struggling with persistent emotional distress and want to explore trauma treatment options, this article is for you. before your start _**[Trauma Therapy in Georgia](https://emilyrsiegel.com/trauma-therapy/)**_, know your signs. _**Call Now-6788227030**_ to speak with a trauma therapist if these challenges are affecting your daily life.
 
 **An Overview**
 
@@ -37,7 +37,7 @@ Trauma can disrupt your ability to maintain healthy connections. People often ex
 
 ![alt](https://emilyrsiegel.com/wp-content/uploads/2021/11/Hypnotherapy-1-1.png)
 
-**Choosing the Right Path to Treatment **
+**Choosing the Right Path to Treatment**
 
 Identifying trauma’s impact can be your first step to healing. If you are struggling with emotional reactivity or relational challenges, or seeking trauma treatment, it can offer the right tool to regain control over your life. 
 
