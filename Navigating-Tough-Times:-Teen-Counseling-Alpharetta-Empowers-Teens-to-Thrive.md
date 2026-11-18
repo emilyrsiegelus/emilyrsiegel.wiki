@@ -12,8 +12,7 @@ Parents often feel lost as they watch their teens withdraw or struggle. You’re
 
 Teenagers are growing up in a digitally saturated world. Social media highlights and cyberbullying aren’t just “online problems”—they bleed into school performance, friendships, and self-esteem. The CDC reports that one in three high school students experiences persistent feelings of sadness or hopelessness. That’s a trend that’s only increased in the past decade.
 
-With the right support, these challenges don’t have to define a young person’s life. Teen Counseling Alpharetta gives teens a safe place to open up about pressures they may not even share with family or friends. Concerned about your teen's emotional well-being? _**[Contact Us]**_
-_**(https://emilyrsiegel.com/contact/)**_ today to learn more about personalized teen counseling support.
+With the right support, these challenges don’t have to define a young person’s life. Teen Counseling Alpharetta gives teens a safe place to open up about pressures they may not even share with family or friends. Concerned about your teen's emotional well-being?_**[Contact Us](https://emilyrsiegel.com/contact/)**_today to learn more about personalized teen counseling support.
 
 **What Makes a Teen Anxiety Therapist Alpharetta Effective?**
 
@@ -45,10 +44,10 @@ A Teen Anxiety Therapist Alpharetta often sees teens grappling with perfectionis
 
 Walking into a counselor’s office can feel intimidating for a teen. Here’s a quick look at what the process usually involves:
 
-**1.	Assessment and Rapport-Building:** The counselor takes time to get to know your teen, making them comfortable before diving into deeper issues.
-**2.	Goal Setting:** Together, they identify what your teen wants to change or improve.
-**3.	Skill Building: **Through exercises, discussion, and sometimes even creative outlets, teens learn to manage stress, reframe negative thoughts, and build confidence.
-**4.	Progress Reviews:** Regular check-ins track growth and address new challenges as they arise.
+**1.Assessment and Rapport-Building:** The counselor takes time to get to know your teen, making them comfortable before diving into deeper issues.
+**2.Goal Setting:** Together, they identify what your teen wants to change or improve.
+**3.Skill Building:** Through exercises, discussion, and sometimes even creative outlets, teens learn to manage stress, reframe negative thoughts, and build confidence.
+**4.Progress Reviews:** Regular check-ins track growth and address new challenges as they arise.
 
 Parents can usually expect periodic updates (with the teen’s permission) to ensure everyone is on the same page.
 
