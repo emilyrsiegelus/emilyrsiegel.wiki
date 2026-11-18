@@ -45,8 +45,11 @@ A Teen Anxiety Therapist Alpharetta often sees teens grappling with perfectionis
 Walking into a counselor’s office can feel intimidating for a teen. Here’s a quick look at what the process usually involves:
 
 **1.Assessment and Rapport-Building:** The counselor takes time to get to know your teen, making them comfortable before diving into deeper issues.
+
 **2.Goal Setting:** Together, they identify what your teen wants to change or improve.
+
 **3.Skill Building:** Through exercises, discussion, and sometimes even creative outlets, teens learn to manage stress, reframe negative thoughts, and build confidence.
+
 **4.Progress Reviews:** Regular check-ins track growth and address new challenges as they arise.
 
 Parents can usually expect periodic updates (with the teen’s permission) to ensure everyone is on the same page.
