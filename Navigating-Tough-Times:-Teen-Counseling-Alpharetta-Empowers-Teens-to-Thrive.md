@@ -12,7 +12,7 @@ Parents often feel lost as they watch their teens withdraw or struggle. You’re
 
 Teenagers are growing up in a digitally saturated world. Social media highlights and cyberbullying aren’t just “online problems”—they bleed into school performance, friendships, and self-esteem. The CDC reports that one in three high school students experiences persistent feelings of sadness or hopelessness. That’s a trend that’s only increased in the past decade.
 
-With the right support, these challenges don’t have to define a young person’s life. Teen Counseling Alpharetta gives teens a safe place to open up about pressures they may not even share with family or friends. Concerned about your teen's emotional well-being?_**[Contact Us] (https://emilyrsiegel.com/contact/)**_ ftoday to learn more about personalized teen counseling support.
+With the right support, these challenges don’t have to define a young person’s life. Teen Counseling Alpharetta gives teens a safe place to open up about pressures they may not even share with family or friends. Concerned about your teen's emotional well-being?_**[Contact Us](https://emilyrsiegel.com/contact/)**_ ftoday to learn more about personalized teen counseling support.
 
 **What Makes a Teen Anxiety Therapist Alpharetta Effective?**
 
