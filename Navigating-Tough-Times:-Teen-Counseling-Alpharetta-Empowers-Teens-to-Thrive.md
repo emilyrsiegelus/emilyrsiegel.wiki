@@ -25,7 +25,7 @@ Here’s what sets them apart:
 * Experience with Evidence-Based Therapies Like CBT and DBT
 * A Neutral, Judgment-Free Space for Open Conversations
 
-For instance, an experienced therapist might recognize early signs of social anxiety that parents mistake for normal shyness, intervening before the problem grows. Ready to help your teenager manage anxiety with professional guidance? _**Call Now-678208227030**_to discuss your concerns and learn about available counseling services.
+For instance, an experienced therapist might recognize early signs of social anxiety that parents mistake for normal shyness, intervening before the problem grows. Ready to help your teenager manage anxiety with professional guidance? _**Call Now-678208227030**_ to discuss your concerns and learn about available counseling services.
 
 **Common Issues Addressed in Teen Counseling**
 
