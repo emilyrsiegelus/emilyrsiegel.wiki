@@ -12,7 +12,7 @@ Parents often feel lost as they watch their teens withdraw or struggle. You’re
 
 Teenagers are growing up in a digitally saturated world. Social media highlights and cyberbullying aren’t just “online problems”—they bleed into school performance, friendships, and self-esteem. The CDC reports that one in three high school students experiences persistent feelings of sadness or hopelessness. That’s a trend that’s only increased in the past decade.
 
-With the right support, these challenges don’t have to define a young person’s life. Teen Counseling Alpharetta gives teens a safe place to open up about pressures they may not even share with family or friends. Concerned about your teen's emotional well-being?_**[Contact Us](https://emilyrsiegel.com/contact/)**_today to learn more about personalized teen counseling support.
+With the right support, these challenges don’t have to define a young person’s life. Teen Counseling Alpharetta gives teens a safe place to open up about pressures they may not even share with family or friends. Concerned about your teen's emotional well-being?_**[Contact Us] (https://emilyrsiegel.com/contact/)**_ ftoday to learn more about personalized teen counseling support.
 
 **What Makes a Teen Anxiety Therapist Alpharetta Effective?**
 
@@ -25,7 +25,7 @@ Here’s what sets them apart:
 * Experience with Evidence-Based Therapies Like CBT and DBT
 * A Neutral, Judgment-Free Space for Open Conversations
 
-For instance, an experienced therapist might recognize early signs of social anxiety that parents mistake for normal shyness, intervening before the problem grows. Ready to help your teenager manage anxiety with professional guidance? _**Call Now - 678208227030 **_to discuss your concerns and learn about available counseling services.
+For instance, an experienced therapist might recognize early signs of social anxiety that parents mistake for normal shyness, intervening before the problem grows. Ready to help your teenager manage anxiety with professional guidance? _**Call Now-678208227030**_to discuss your concerns and learn about available counseling services.
 
 **Common Issues Addressed in Teen Counseling**
 
@@ -68,7 +68,7 @@ When seeking counseling, consider these factors:
 * Availability (Evening or Weekend Appointments?)
 * Parent Involvement Policy
 
-Many providers offer a short phone consultation so you and your teen can ask questions before starting. _**[Contact](mailto:therapy@emilyrebeccasiegel.com) **_to discuss your questions and learn more about available counseling services.
+Many providers offer a short phone consultation so you and your teen can ask questions before starting. _**[Contact](mailto:therapy@emilyrebeccasiegel.com)**_ to discuss your questions and learn more about available counseling services.
 
 ![alt](https://emilyrsiegel.com/wp-content/uploads/2021/11/Hypnotherapy-1-1.png)
 
