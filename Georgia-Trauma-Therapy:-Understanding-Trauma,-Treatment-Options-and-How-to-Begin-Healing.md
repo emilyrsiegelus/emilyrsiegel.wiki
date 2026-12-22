@@ -2,8 +2,7 @@
 
 ![alt](https://emilyrsiegel.com/wp-content/uploads/2021/11/Trauma.jpg)
 
-Trauma does not always look the way people expect. Sometimes it follows a single frightening event, like a car accident. Sometimes it builds quietly over years, shaped by an unsafe childhood home or a relationship that wore away a person's sense of safety. Its effects can surface long afterward as anxiety, numbness, sleep problems, irritability or a constant sense of being on guard. For people searching for _**[Georgia Trauma Therapy]**_
-_**(https://emilyrsiegel.com/trauma-therapy/)**_ , understanding what trauma is and how treatment works can be an important first step toward relief.
+Trauma does not always look the way people expect. Sometimes it follows a single frightening event, like a car accident. Sometimes it builds quietly over years, shaped by an unsafe childhood home or a relationship that wore away a person's sense of safety. Its effects can surface long afterward as anxiety, numbness, sleep problems, irritability or a constant sense of being on guard. For people searching for _**[Georgia Trauma Therapy](https://emilyrsiegel.com/trauma-therapy/)**_ , understanding what trauma is and how treatment works can be an important first step toward relief.
 
 This article explains the different forms trauma can take, common signs, approaches therapists use and how to find a trauma therapist in Georgia who fits your needs.
 
@@ -98,7 +97,7 @@ It is also important to be patient and compassionate with yourself. Trauma recov
 
 The first step is often a brief consultation to determine whether the therapist is a good fit. From there, early sessions focus on building safety, understanding your history and goals, and developing coping skills. Processing traumatic experiences usually comes later, once a foundation of stability is in place. Progress happens at a pace that feels manageable.
 
-[text](https://emilyrsiegel.com/wp-content/uploads/2021/11/Hypnotherapy-1-1.png)
+![alt](https://emilyrsiegel.com/wp-content/uploads/2021/11/Hypnotherapy-1-1.png)
 
 **Taking the First Step Toward Healing**
 
